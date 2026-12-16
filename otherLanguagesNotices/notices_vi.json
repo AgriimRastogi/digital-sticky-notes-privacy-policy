@@ -1,5 +1,14 @@
 [
   {
+    "id": "notice_v3_0_0_updates",
+    "title": "Cập nhật 3.0.0",
+    "tag": "Feature",
+    "imp": false,
+    "message": "• **Pro Canvas:** Đã thêm studio vẽ chuyên nghiệp, nơi nghệ thuật của bạn không còn giới hạn!\n• **4 bức tường:** Sắp xếp ghi chú trên 4 bức tường để tránh lộn xộn.\n• **Gói chủ đề** hoàn toàn mới 🥳\n\n*cùng nhiều cải tiến nhỏ giúp dùng mượt hơn*",
+    "date": "16/12/2026",
+    "timestamp": 1797438500000
+  },
+  {
     "id": "notice_finally_wait_over_v3",
     "title": "Cuối cùng, sự chờ đợi đã kết thúc!",
     "tag": "Announcement",

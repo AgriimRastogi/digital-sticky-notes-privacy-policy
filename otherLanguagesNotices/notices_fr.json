@@ -1,5 +1,14 @@
 [
   {
+    "id": "notice_v3_0_0_updates",
+    "title": "Mises à jour 3.0.0",
+    "tag": "Feature",
+    "imp": false,
+    "message": "• **Pro Canvas :** Un studio d’art professionnel où votre créativité n’a plus de limites !\n• **4 murs :** Organisez vos pense-bêtes sur 4 murs pour éviter l’encombrement.\n• Tout nouveau **pack de thèmes** 🥳\n\n*et d’autres petites améliorations de confort*",
+    "date": "16/12/2026",
+    "timestamp": 1797438500000
+  },
+  {
     "id": "notice_finally_wait_over_v3",
     "title": "Enfin, l’attente est terminée !",
     "tag": "Announcement",

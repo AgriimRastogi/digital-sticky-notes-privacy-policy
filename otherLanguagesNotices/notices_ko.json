@@ -1,5 +1,14 @@
 [
   {
+    "id": "notice_v3_0_0_updates",
+    "title": "3.0.0 업데이트",
+    "tag": "Feature",
+    "imp": false,
+    "message": "• **프로 캔버스:** 창작의 한계가 없는 전문 아트 스튜디오가 추가되었습니다!\n• **4개의 벽면:** 스티키 노트를 4개의 벽면에 깔끔하게 정리해 보세요.\n• 완전히 새로운 **테마 팩** 🥳\n\n*및 기타 소소한 편의성 개선*",
+    "date": "16/12/2026",
+    "timestamp": 1797438500000
+  },
+  {
     "id": "notice_finally_wait_over_v3",
     "title": "드디어 기다림이 끝났습니다!",
     "tag": "Announcement",

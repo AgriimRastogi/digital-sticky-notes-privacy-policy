@@ -1,5 +1,14 @@
 [
   {
+    "id": "notice_v3_0_0_updates",
+    "title": "3.0.0 Updates",
+    "tag": "Feature",
+    "imp": false,
+    "message": "• **Pro Canvas:** Added a professional art studio, where your art knows no limits!\n• **4 Walls:** Organise sticky notes across 4 walls and avoid clutter.\n• Brand new **theme pack** 🥳\n\n*and other minor QoL changes*",
+    "date": "16/12/2026",
+    "timestamp": 1797438500000
+  },
+  {
     "id": "notice_finally_wait_over_v3",
     "title": "Finally, the Wait Is Over!",
     "tag": "Announcement",

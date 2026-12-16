@@ -1,5 +1,14 @@
 [
   {
+    "id": "notice_v3_0_0_updates",
+    "title": "3.0.0 Güncellemeleri",
+    "tag": "Feature",
+    "imp": false,
+    "message": "• **Pro Canvas:** Sanatınızın sınır tanımayacağı profesyonel bir çizim stüdyosu eklendi!\n• **4 Duvar:** Yapışkan notlarınızı 4 duvara düzenleyip dağınıklıktan kurtulun.\n• Yepyeni **tema paketi** 🥳\n\n*ve diğer küçük kullanışlılık iyileştirmeleri*",
+    "date": "16/12/2026",
+    "timestamp": 1797438500000
+  },
+  {
     "id": "notice_finally_wait_over_v3",
     "title": "Sonunda Bekleyiş Sona Erdi!",
     "tag": "Announcement",

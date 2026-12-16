@@ -1,5 +1,14 @@
 [
   {
+    "id": "notice_v3_0_0_updates",
+    "title": "3.0.0 Aktualisierungen",
+    "tag": "Feature",
+    "imp": false,
+    "message": "• **Pro Canvas:** Ein professionelles Kunststudio, in dem deiner Kreativität keine Grenzen gesetzt sind!\n• **4 Wände:** Ordne deine Haftnotizen auf 4 Wänden und vermeide Chaos.\n• Brandneues **Theme-Paket** 🥳\n\n*und weitere kleine QoL-Verbesserungen*",
+    "date": "16/12/2026",
+    "timestamp": 1797438500000
+  },
+  {
     "id": "notice_finally_wait_over_v3",
     "title": "Endlich hat das Warten ein Ende!",
     "tag": "Announcement",

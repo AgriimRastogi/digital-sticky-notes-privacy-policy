@@ -1,5 +1,14 @@
 [
   {
+    "id": "notice_v3_0_0_updates",
+    "title": "3.0.0 版本更新",
+    "tag": "Feature",
+    "imp": false,
+    "message": "• **专业画布：** 新增专业级绘画工作室，让你的创意无限发挥！\n• **4 面墙：** 将便签分类整理到 4 面墙上，告别杂乱。\n• 全新 **主题包** 🥳\n\n*以及其他贴心小优化*",
+    "date": "16/12/2026",
+    "timestamp": 1797438500000
+  },
+  {
     "id": "notice_finally_wait_over_v3",
     "title": "终于，等待结束了！",
     "tag": "Announcement",

@@ -1,5 +1,14 @@
 [
   {
+    "id": "notice_v3_0_0_updates",
+    "title": "Atualizações da versão 3.0.0",
+    "tag": "Feature",
+    "imp": false,
+    "message": "• **Pro Canvas:** Adicionamos um estúdio de arte profissional onde sua arte não tem limites!\n• **4 murais:** Organize suas notas adesivas em 4 murais e evite a bagunça.\n• Novo **pacote de temas** 🥳\n\n*e outras pequenas melhorias de qualidade*",
+    "date": "16/12/2026",
+    "timestamp": 1797438500000
+  },
+  {
     "id": "notice_finally_wait_over_v3",
     "title": "Finalmente a espera acabou!",
     "tag": "Announcement",
